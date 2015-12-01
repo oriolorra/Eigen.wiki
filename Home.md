@@ -10,11 +10,11 @@ p_O = [10.8, -2,7] ; m_B = [3.1, 1.2] ; θ=28 o ;β=41 o ; q_S = [12, 3] ;
 
 //Rotation matrix
 
-R_O_B[] =   cosθ −sinθ
-            sinθ cosθ
+R_O_B[2,2] =   [cosθ, −sinθ]
+            [sinθ, cosθ]
 
-; R_B_S[] =  cosβ −sinβ
-             sinβ cosβ
+; R_B_S[2,2] = [cosβ, −sinβ]
+            [sinβ, cosβ]
 
 It transform this rotation matrix into homogeneous matrix
 So, the program gives q_O and q_B.
