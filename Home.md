@@ -16,5 +16,7 @@ R_O_B[2,2] =   [cosθ, −sinθ]
 ; R_B_S[2,2] = [cosβ, −sinβ]
             [sinβ, cosβ]
 
-It transform this rotation matrix into homogeneous matrix
-So, the program gives q_O and q_B.
+
+I transform them, the rotations matrixs, into homogeneous matrix.
+
+Finally, the program gives Vector q in Base coordinates and Origin coordinates.
